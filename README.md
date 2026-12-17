@@ -2,7 +2,6 @@
 
 Analysis code for kidney-marker availability and paired eGFR–UACR categories
 among adults hospitalized in Endocrinology and Diabetology, 2017–September 2026.
-The code follows the v27 study analysis.
 
 ## Data
 
